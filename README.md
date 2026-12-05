@@ -10,6 +10,37 @@ I build new things with AI, design and code. I design how AI agents work, then u
 - Graduate of the **Generation Thailand Junior Software Developer Program**, Cohort 12 (2026)
 - Freelance creative designer and video editor since 2020
 
+### My path
+
+```mermaid
+flowchart LR
+  subgraph design["Design · 2020–2024"]
+    direction TB
+    A["Freelance Creative Designer / Editor<br/>2020 – present"]
+    B["Graphic / Pre-press<br/>Welcome Media Together<br/>2021–2023"]
+    C["Figma & UX/UI for E-commerce<br/>FutureSkill · 2023"]
+    D["Graphic / UI Designer<br/>Training Ground Bkk<br/>2023–2024"]
+    A --> B --> C --> D
+  end
+
+  subgraph learn["Learning to code · 2026"]
+    direction TB
+    E["Junior Software Developer Program<br/>Generation Thailand · Cohort 12<br/>Mar–Jun 2026"]
+    F["Roamie<br/>S.IMPACT 2026 incubation · May 2026"]
+    E --> F
+  end
+
+  subgraph dev["Software · 2026 – now"]
+    direction TB
+    G["Software Developer Intern<br/>Alyssa Global · Jul–Aug 2026"]
+    H["Junior Software Developer<br/>Alyssa Global · Sep 2026 – present"]
+    I["Open-source AI agent skills<br/>+ side projects: Yuumi, PS5 DJ"]
+    G --> H --> I
+  end
+
+  design --> learn --> dev
+```
+
 ### What I'm building
 
 | Project | What it is |
